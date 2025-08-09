@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* กำหนดสีและเงาใน @theme ให้ตรงกับที่โค้ดใช้ */
+@theme {
+  --color-brand-50:  #f8fafc;
+  --color-brand-100: #f1f5f9;
+  --color-brand-200: #e2e8f0;
+  --color-brand-300: #cbd5e1;
+  --color-brand-400: #94a3b8;
+  --color-brand-500: #64748b;
+  --color-brand-600: #475569;
+  --color-brand-700: #334155;
+  --color-brand-800: #1f2937;
+  --color-brand-900: #0f172a;
+
+  /* เงาแบบ custom สำหรับคลาส shadow-soft */
+  --shadow-soft: 0 8px 30px rgba(0,0,0,.06);
+}
+
+:root { color-scheme: light; }
+body { @apply text-brand-800; }
+.btn { @apply inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-800 text-white hover:bg-brand-700 transition shadow-soft; }
+.input { @apply w-full rounded-xl border border-brand-200 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-300; }
+.card { @apply rounded-2xl bg-white shadow-soft border border-brand-100; }
+.label { @apply text-sm text-brand-600; }
+.badge { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs bg-brand-100 text-brand-700; }
